@@ -54,7 +54,9 @@ WF4 is set as the **Error Workflow** for all workflows.
 ![WF1 – Telegram Menu & Products](docs/screenshots/wf1-telegram-menu-products.png)
  
 #### WF2 – Process & Save Order
-![WF2 – Process & Save Order](docs/screenshots/wf2-process-save-order.png)
+![WF2 – Process & Save Order](docs/screenshots/wf2-process-save-order-1.png)
+
+![WF2 – Process & Save Order](docs/screenshots/wf2-process-save-order-2.png)
  
 #### WF3 – Dashboard Metrics
 ![WF3 – Dashboard Metrics](docs/screenshots/wf3-dashboard-metrics.png)
