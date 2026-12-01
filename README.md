@@ -48,6 +48,23 @@ Telegram  ──►  n8n workflows  ──►  Supabase (Postgres + Auth)  ◄�
  
 WF4 is set as the **Error Workflow** for all workflows.
  
+### Workflow Screenshots
+ 
+#### WF1 – Telegram Menu & Products
+![WF1 – Telegram Menu & Products](docs/images/wf1-telegram-menu-products.png)
+ 
+#### WF2 – Process & Save Order
+![WF2 – Process & Save Order](docs/images/wf2-process-save-order.png)
+ 
+#### WF3 – Dashboard Metrics
+![WF3 – Dashboard Metrics](docs/images/wf3-dashboard-metrics.png)
+ 
+#### WF4 – Central Error Logging
+![WF4 – Central Error Logging](docs/images/wf4-error-logging.png)
+ 
+#### WF5 – Weekly Report
+![WF5 – Weekly Report](docs/images/wf5-weekly-report.png)
+ 
 ## Database
  
 Supabase (Postgres). Core tables:
@@ -75,7 +92,6 @@ Only the single highest eligible discount is applied (no stacking).
 | --- | --- | --- |
 | Large order | Subtotal ≥ EGP 3,000 | 10% |
 | Returning customer | Confirmed purchase in the previous 12 months | 5% |
- 
  
 ## Dashboard Metrics
  
