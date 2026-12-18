@@ -1,38 +1,5 @@
 {
-  "name": "Process and Save  order",
   "nodes": [
-    {
-      "parameters": {
-        "content": "## THE PLACE OF SUPABASE DATA\n",
-        "height": 304,
-        "width": 272,
-        "color": 3
-      },
-      "type": "n8n-nodes-base.stickyNote",
-      "typeVersion": 1,
-      "position": [
-        -16,
-        -16
-      ],
-      "id": "786fe2b2-eb2d-41ea-aa6d-700409f7af8a",
-      "name": "Sticky Note1"
-    },
-    {
-      "parameters": {
-        "content": "## THE PLACE OF WF1 \n",
-        "height": 272,
-        "width": 256,
-        "color": 6
-      },
-      "type": "n8n-nodes-base.stickyNote",
-      "typeVersion": 1,
-      "position": [
-        -320,
-        0
-      ],
-      "id": "08379150-b5f3-4481-8940-1ddd7da68897",
-      "name": "Sticky Note2"
-    },
     {
       "parameters": {
         "operation": "sendAndWait",
@@ -53,16 +20,16 @@
       "type": "n8n-nodes-base.telegram",
       "typeVersion": 1.2,
       "position": [
-        3104,
-        352
+        3024,
+        272
       ],
-      "id": "762aff6a-366a-4768-8716-f5847ffc2294",
+      "id": "674e697b-e608-4708-bb64-62aa845f0f8a",
       "name": "Ask For Confirmation",
-      "webhookId": "701b2d21-783c-40cf-88d6-16ddd8338ab6",
+      "webhookId": "1621bf36-92de-4f30-8906-d71cdba52e65",
       "credentials": {
         "telegramApi": {
-          "id": "02G9eguVr1WjKvDj",
-          "name": "Sales bot"
+          "id": "qT9mqSTuJJ2RYca3",
+          "name": "Telegram account"
         }
       }
     },
@@ -94,10 +61,10 @@
       "type": "n8n-nodes-base.if",
       "typeVersion": 2.4,
       "position": [
-        3328,
-        352
+        3200,
+        272
       ],
-      "id": "71de2512-d3c9-4ace-b17e-2b63a548d303",
+      "id": "85aafa41-c08d-4186-91f8-c16608f5ca62",
       "name": "Approved"
     },
     {
@@ -111,16 +78,16 @@
       "type": "n8n-nodes-base.telegram",
       "typeVersion": 1.2,
       "position": [
-        5104,
-        256
+        4912,
+        144
       ],
-      "id": "f746465e-2ee0-44ac-8903-ecead414d2fb",
+      "id": "77248588-310d-48a4-9cad-d8a9fe6a4a2e",
       "name": "Send Order Confirmation&Receipt",
-      "webhookId": "65dc17ee-2b2d-4e4f-bfb8-be86c605d010",
+      "webhookId": "54190471-8e4c-4fc1-b5aa-12a5d463b568",
       "credentials": {
         "telegramApi": {
-          "id": "02G9eguVr1WjKvDj",
-          "name": "Sales bot"
+          "id": "qT9mqSTuJJ2RYca3",
+          "name": "Telegram account"
         }
       }
     },
@@ -169,14 +136,14 @@
       "type": "n8n-nodes-base.supabase",
       "typeVersion": 1,
       "position": [
-        3552,
-        240
+        3472,
+        144
       ],
-      "id": "c841772f-86a7-4b09-baca-0f1017034bc3",
+      "id": "1a093db6-369c-411a-87c9-0a91ff75a2e2",
       "name": "Insert into orders",
       "credentials": {
         "supabaseOAuth2Api": {
-          "id": "XSDstPdk7OqKNLbD",
+          "id": "kucGxQ09HPTX8apy",
           "name": "Supabase account"
         }
       }
@@ -193,32 +160,17 @@
       "typeVersion": 1.2,
       "position": [
         3776,
-        480
+        592
       ],
-      "id": "5e4dd9c4-491d-4e86-96aa-577de8168204",
+      "id": "015f1f11-e09a-4c70-a560-5073688d6369",
       "name": "Send Order Cancellation Reply",
-      "webhookId": "0e3ea804-0333-4b75-aed4-376b2e20a564",
+      "webhookId": "5e849525-42d5-41b9-bbe9-a83fd18c20f7",
       "credentials": {
         "telegramApi": {
-          "id": "02G9eguVr1WjKvDj",
-          "name": "Sales bot"
+          "id": "qT9mqSTuJJ2RYca3",
+          "name": "Telegram account"
         }
       }
-    },
-    {
-      "parameters": {
-        "content": "## WF1  AND ITS DATA FOR INSERT\n",
-        "width": 176,
-        "color": "#7A11E4"
-      },
-      "type": "n8n-nodes-base.stickyNote",
-      "typeVersion": 1,
-      "position": [
-        288,
-        48
-      ],
-      "id": "13d6c328-d5e3-49ff-99cf-955e6a351cd9",
-      "name": "Sticky Note"
     },
     {
       "parameters": {
@@ -251,10 +203,10 @@
       "type": "n8n-nodes-base.executeWorkflowTrigger",
       "typeVersion": 1.3,
       "position": [
-        432,
-        336
+        176,
+        320
       ],
-      "id": "61a3c5a8-19c1-46a4-97be-05409ba85a61",
+      "id": "f5a3036e-1bca-4b67-93e4-50bc23da2886",
       "name": "When Executed by Another Workflow"
     },
     {
@@ -274,18 +226,18 @@
           ]
         }
       },
-      "id": "3ee00480-c325-4b45-a08f-e8658a55b76c",
+      "id": "08e8aa11-3712-4b50-9a57-d757fb636911",
       "name": "Find Customer",
       "type": "n8n-nodes-base.supabase",
       "typeVersion": 1,
       "position": [
-        672,
-        336
+        368,
+        320
       ],
       "alwaysOutputData": true,
       "credentials": {
         "supabaseOAuth2Api": {
-          "id": "XSDstPdk7OqKNLbD",
+          "id": "kucGxQ09HPTX8apy",
           "name": "Supabase account"
         }
       }
@@ -315,13 +267,13 @@
         },
         "options": {}
       },
-      "id": "99b155d7-9c23-4d22-8957-ee7612e691bc",
+      "id": "e145d3bb-cec3-40b5-a3b0-b0360756ae05",
       "name": "Is New Customer?",
       "type": "n8n-nodes-base.if",
       "typeVersion": 2.4,
       "position": [
-        864,
-        336
+        624,
+        320
       ]
     },
     {
@@ -342,17 +294,17 @@
           ]
         }
       },
-      "id": "72d5e972-5ea7-4e30-aa9a-0b21fe17cee6",
+      "id": "b324a527-4ee5-45d4-8683-b0b7ab37de65",
       "name": "Create Customer",
       "type": "n8n-nodes-base.supabase",
       "typeVersion": 1,
       "position": [
-        1088,
-        256
+        832,
+        272
       ],
       "credentials": {
         "supabaseOAuth2Api": {
-          "id": "XSDstPdk7OqKNLbD",
+          "id": "kucGxQ09HPTX8apy",
           "name": "Supabase account"
         }
       }
@@ -419,13 +371,13 @@
         },
         "options": {}
       },
-      "id": "2bea5c82-06a1-42b1-a943-3e77a1466ef2",
+      "id": "ee2f25c5-4b7e-4930-bfaf-ce99f4b26bbf",
       "name": "Normalize Input",
       "type": "n8n-nodes-base.set",
       "typeVersion": 3.5,
       "position": [
-        1312,
-        352
+        1280,
+        288
       ]
     },
     {
@@ -460,13 +412,13 @@
         },
         "options": {}
       },
-      "id": "74af3baa-52a8-49c2-a94b-e3b4dbf605b5",
+      "id": "ef342dd4-ffda-44f7-a4d6-437dae27892e",
       "name": "Result - Saved",
       "type": "n8n-nodes-base.set",
       "typeVersion": 3.5,
       "position": [
-        5344,
-        256
+        5152,
+        160
       ]
     },
     {
@@ -489,13 +441,13 @@
         },
         "options": {}
       },
-      "id": "e1e9f4bb-d334-4410-ac5c-84a360caa78e",
+      "id": "e4fd252d-150d-4bc2-bb19-c247f9c25a6d",
       "name": "Result - Cancelled",
       "type": "n8n-nodes-base.set",
       "typeVersion": 3.5,
       "position": [
-        4000,
-        480
+        3984,
+        592
       ]
     },
     {
@@ -503,13 +455,13 @@
         "mode": "runOnceForEachItem",
         "jsCode": "const d = $json;\nlet items = d.items;\nif (typeof items === 'string') {\n  try { items = JSON.parse(items); } catch (e) { items = null; }\n}\n\nconst errors = [];\nconst merged = {};\n\nif (!Array.isArray(items) || items.length === 0) {\n  errors.push('The order has no items.');\n} else {\n  for (const it of items) {\n    const pid = Number(it && it.product_id);\n    const qty = Number(it && it.quantity);\n    if (!Number.isSafeInteger(pid) || pid <= 0) { errors.push('One of the items has an invalid product.'); continue; }\n    if (!Number.isSafeInteger(qty) || qty <= 0) { errors.push('Quantity must be a positive whole number for each item.'); continue; }\n    merged[pid] = (merged[pid] || 0) + qty;\n  }\n}\n\nconst cart = Object.entries(merged).map(([pid, qty]) => ({ product_id: Number(pid), quantity: qty }));\nif (cart.length > 20) errors.push('Too many different products in one order (max 20).');\n\nconst phone = String(d.phone || '').replace(/[\\s-]/g, '').replace(/^\\+?20/, '0');\nif (!/^01[0125][0-9]{8}$/.test(phone)) {\n  errors.push('The phone number must be a valid Egyptian mobile number, for example 01012345678.');\n}\n\nconst address = String(d.delivery_address || '').trim();\nif (address.length < 10) {\n  errors.push('The delivery address is too short. Please send the area, street and building or apartment.');\n}\n\nconst customerId = Number(d.customer_id);\nif (!Number.isSafeInteger(customerId) || customerId <= 0) {\n  errors.push('The customer could not be identified.');\n}\n\nreturn {\n  json: {\n    ...d,\n    customer_id: customerId,\n    items: cart,\n    phone,\n    delivery_address: address,\n    product_ids: cart.map(i => i.product_id).join(','),\n    ok: errors.length === 0,\n    status: 'invalid_input',\n    message: errors.join(' ')\n  }\n};"
       },
-      "id": "11952599-31b2-4d57-bd57-f491694f2e20",
+      "id": "aa0acdc7-425d-4c11-b3c4-d8d4e6e9e022",
       "name": "Validate Input",
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
       "position": [
         1536,
-        352
+        288
       ]
     },
     {
@@ -537,13 +489,13 @@
         },
         "options": {}
       },
-      "id": "0f001d2c-6fd8-48c2-9c47-6dd53d90a3f5",
+      "id": "af92b674-cc7c-4d13-8242-6c8676abf466",
       "name": "Input OK?",
       "type": "n8n-nodes-base.if",
       "typeVersion": 2.4,
       "position": [
-        1760,
-        352
+        1728,
+        288
       ]
     },
     {
@@ -556,18 +508,18 @@
         "filterType": "string",
         "filterString": "=id=in.({{ $json.product_ids }})"
       },
-      "id": "0b744205-6854-4520-b7de-19e9c4057550",
+      "id": "32854945-a13a-41dc-9a98-280133baa498",
       "name": "Get Products",
       "type": "n8n-nodes-base.supabase",
       "typeVersion": 1,
       "position": [
-        1984,
-        352
+        1952,
+        288
       ],
       "alwaysOutputData": true,
       "credentials": {
         "supabaseOAuth2Api": {
-          "id": "XSDstPdk7OqKNLbD",
+          "id": "kucGxQ09HPTX8apy",
           "name": "Supabase account"
         }
       }
@@ -576,13 +528,13 @@
       "parameters": {
         "jsCode": "const input = $('Validate Input').first().json;\nconst rows = $input.all().map(i => i.json).filter(r => r && r.id !== undefined);\nconst byId = {};\nfor (const r of rows) byId[Number(r.id)] = r;\n\nconst problems = [];\nconst lines = [];\n\nfor (const it of input.items) {\n  const p = byId[it.product_id];\n  if (!p) { problems.push(`Product ${it.product_id} was not found.`); continue; }\n  if (!p.is_available || Number(p.stock_qty) <= 0) { problems.push(`${p.name} is not available right now.`); continue; }\n  if (Number(p.stock_qty) < it.quantity) { problems.push(`Only ${p.stock_qty} of ${p.name} left in stock (requested ${it.quantity}).`); continue; }\n  const price = Number(p.price);\n  lines.push({\n    product_id: it.product_id,\n    name: p.name,\n    quantity: it.quantity,\n    unit_price: price,\n    line_total: Math.round(price * it.quantity * 100) / 100,\n    stock_qty: Number(p.stock_qty)\n  });\n}\n\nreturn [{\n  json: {\n    ...input,\n    cart: lines,\n    ok: problems.length === 0,\n    status: problems.some(m => m.startsWith('Only')) ? 'out_of_stock' : 'unavailable',\n    message: problems.join(' ')\n  }\n}];"
       },
-      "id": "c1d6789f-5237-4913-8dcb-2fae67257574",
+      "id": "084ec2c2-7fed-4bba-876b-9bbe65935273",
       "name": "Build Cart",
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
       "position": [
-        2208,
-        352
+        2240,
+        240
       ]
     },
     {
@@ -610,13 +562,13 @@
         },
         "options": {}
       },
-      "id": "986fe201-cc2d-4de7-84e6-15e8c145b085",
+      "id": "da0abef4-687e-487b-9876-eb59c8b0c948",
       "name": "Cart OK?",
       "type": "n8n-nodes-base.if",
       "typeVersion": 2.4,
       "position": [
-        2432,
-        352
+        2384,
+        240
       ]
     },
     {
@@ -639,13 +591,13 @@
         },
         "options": {}
       },
-      "id": "62111f10-ae2b-467d-95dc-d074dec1e7ca",
+      "id": "2df983cc-6400-4c7c-8026-e4f69d3c0a3c",
       "name": "Result - Problem",
       "type": "n8n-nodes-base.set",
       "typeVersion": 3.5,
       "position": [
-        2208,
-        592
+        2496,
+        400
       ]
     },
     {
@@ -657,18 +609,18 @@
         "limit": 1,
         "filterType": "none"
       },
-      "id": "0bbc4da1-deb2-42ed-b83d-76dc792a3ee2",
+      "id": "ca542c0c-a658-479a-ab53-870c5d4a44b9",
       "name": "Get Settings",
       "type": "n8n-nodes-base.supabase",
       "typeVersion": 1,
       "position": [
-        2656,
-        352
+        2624,
+        272
       ],
       "alwaysOutputData": true,
       "credentials": {
         "supabaseOAuth2Api": {
-          "id": "XSDstPdk7OqKNLbD",
+          "id": "kucGxQ09HPTX8apy",
           "name": "Supabase account"
         }
       }
@@ -677,26 +629,26 @@
       "parameters": {
         "jsCode": "const cart = $('Build Cart').first().json;\nconst settings = $input.first().json || {};\nconst vipRate = Number(settings.vip_discount_percent ?? 0);\nconst vipThreshold = Number(settings.vip_threshold ?? 0);\n\nconst subtotal = Math.round(cart.cart.reduce((s, l) => s + l.line_total, 0) * 100) / 100;\nconst isVip = cart.is_vip === true;\nconst discountPercent = isVip ? vipRate : 0;\nconst discountAmount = Math.round(subtotal * discountPercent) / 100;\nconst total = Math.round((subtotal - discountAmount) * 100) / 100;\nconst newTotalSpent = Math.round((Number(cart.total_spent) + total) * 100) / 100;\nconst becomesVip = !isVip && vipThreshold > 0 && newTotalSpent >= vipThreshold;\n\nconst itemsText = cart.cart.map(l => `• ${l.quantity} x ${l.name} - ${l.line_total} EGP`).join('\\n');\n\nreturn [{\n  json: {\n    ...cart,\n    subtotal,\n    discount_percent: discountPercent,\n    discount_amount: discountAmount,\n    total,\n    discount_reason: isVip ? 'VIP customer' : 'none',\n    new_total_spent: newTotalSpent,\n    becomes_vip: becomesVip,\n    items_text: itemsText\n  }\n}];"
       },
-      "id": "dff6f0a0-8e44-4af5-b53e-aed7958dabc5",
+      "id": "a6d23716-8542-42d1-9059-9fdade0e122e",
       "name": "Calculate Totals",
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
       "position": [
-        2880,
-        352
+        2848,
+        272
       ]
     },
     {
       "parameters": {
         "jsCode": "const calc = $('Calculate Totals').first().json;\nconst orderId = $input.first().json.id;\n\nreturn calc.cart.map(l => ({\n  json: {\n    order_id: orderId,\n    product_id: l.product_id,\n    quantity: l.quantity,\n    unit_price: l.unit_price,\n    new_stock: l.stock_qty - l.quantity\n  }\n}));"
       },
-      "id": "8d48ce42-c580-4525-91d7-8da74ae496bd",
+      "id": "ceb21827-1f59-4e1a-b20c-0a507f58ea3b",
       "name": "Build Order Items",
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
       "position": [
-        3776,
-        240
+        3696,
+        144
       ]
     },
     {
@@ -725,17 +677,17 @@
           ]
         }
       },
-      "id": "d49974f2-8fdd-4143-8931-6a320315b1fc",
+      "id": "055248bb-4e39-41e9-a732-e4be5e9087d0",
       "name": "Insert Order Items",
       "type": "n8n-nodes-base.supabase",
       "typeVersion": 1,
       "position": [
-        4000,
-        240
+        3920,
+        144
       ],
       "credentials": {
         "supabaseOAuth2Api": {
-          "id": "XSDstPdk7OqKNLbD",
+          "id": "kucGxQ09HPTX8apy",
           "name": "Supabase account"
         }
       }
@@ -769,17 +721,17 @@
           ]
         }
       },
-      "id": "15cf222b-08c4-4a29-a456-4f42c8810e58",
+      "id": "59feb999-56ee-41fa-b562-f28dd7729db0",
       "name": "Update Stock",
       "type": "n8n-nodes-base.supabase",
       "typeVersion": 1,
       "position": [
-        4224,
-        240
+        4144,
+        144
       ],
       "credentials": {
         "supabaseOAuth2Api": {
-          "id": "XSDstPdk7OqKNLbD",
+          "id": "kucGxQ09HPTX8apy",
           "name": "Supabase account"
         }
       }
@@ -821,18 +773,18 @@
           ]
         }
       },
-      "id": "da6c3136-0447-4c58-ac11-4f6947791214",
+      "id": "acada503-0dc7-4432-abe6-b60306b10403",
       "name": "Update Customer",
       "type": "n8n-nodes-base.supabase",
       "typeVersion": 1,
       "position": [
-        4448,
-        240
+        4368,
+        144
       ],
       "executeOnce": true,
       "credentials": {
         "supabaseOAuth2Api": {
-          "id": "XSDstPdk7OqKNLbD",
+          "id": "kucGxQ09HPTX8apy",
           "name": "Supabase account"
         }
       }
@@ -862,13 +814,13 @@
         },
         "options": {}
       },
-      "id": "fff81bc8-7e1e-4187-92ad-1741ddcd0928",
+      "id": "dcc3385f-ce0b-474e-a1e7-1da58ee7e9f9",
       "name": "Newly VIP?",
       "type": "n8n-nodes-base.if",
       "typeVersion": 2.4,
       "position": [
-        4672,
-        240
+        4592,
+        144
       ]
     },
     {
@@ -896,17 +848,17 @@
           ]
         }
       },
-      "id": "8265d8f7-7a7d-4468-89d1-f831228118bc",
+      "id": "d6b98066-4926-413a-8e2c-dbc0d893a038",
       "name": "Set VIP Since",
       "type": "n8n-nodes-base.supabase",
       "typeVersion": 1,
       "position": [
-        4896,
-        144
+        4736,
+        48
       ],
       "credentials": {
         "supabaseOAuth2Api": {
-          "id": "XSDstPdk7OqKNLbD",
+          "id": "kucGxQ09HPTX8apy",
           "name": "Supabase account"
         }
       }
@@ -953,23 +905,101 @@
           ]
         }
       },
-      "id": "25eabc6e-a8b9-451a-94cf-018de9c33de3",
+      "id": "ee38655b-5e14-498d-a170-c21b41cd497c",
       "name": "Insert Cancelled Order",
       "type": "n8n-nodes-base.supabase",
       "typeVersion": 1,
       "position": [
-        3552,
-        480
+        3504,
+        576
       ],
       "credentials": {
         "supabaseOAuth2Api": {
-          "id": "XSDstPdk7OqKNLbD",
+          "id": "kucGxQ09HPTX8apy",
           "name": "Supabase account"
         }
       }
+    },
+    {
+      "parameters": {
+        "content": "## 1. Customer Handling\n**Receive and identify the customer**\n\nReceives the order from WF1, searches for the customer in Supabase, and creates a new record if none exists.",
+        "height": 352,
+        "width": 848,
+        "color": "#7D0FEB"
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        128,
+        160
+      ],
+      "id": "ad5e1eab-9dd9-4c29-82b3-a11ed1d83aae",
+      "name": "Sticky Note3"
+    },
+    {
+      "parameters": {
+        "content": "## 2. Input Validation\n**Validate the order data**\n\nStandardizes the input and verifies the phone number, address, and quantities. Invalid orders are rejected with an error message.",
+        "height": 368,
+        "width": 880,
+        "color": 5
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1184,
+        112
+      ],
+      "id": "a5093bfb-6e22-460b-b1eb-02c2e9f5918c",
+      "name": "Sticky Note4"
+    },
+    {
+      "parameters": {
+        "content": "## 4. Confirmed Order\n**Save the order**\n\nSaves the order and its items in Supabase, updates stock and customer data, upgrades eligible customers to VIP, and sends the receipt.",
+        "height": 400,
+        "width": 1968,
+        "color": "#814BD2"
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        3392,
+        -32
+      ],
+      "id": "14af32e2-36ae-40c3-9358-048dc9b917bd",
+      "name": "Sticky Note5"
+    },
+    {
+      "parameters": {
+        "content": "## 3. Cart, Pricing and Confirmation\n**Build the order and get approval**\n\nChecks product availability and stock, calculates the total with the VIP discount, and asks the customer to confirm on Telegram.",
+        "height": 480,
+        "width": 1152
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        2192,
+        64
+      ],
+      "id": "a13bf773-7bf0-479e-a5a3-2322ab23b247",
+      "name": "Sticky Note6"
+    },
+    {
+      "parameters": {
+        "content": "## 5. Cancelled Order\n**Handle cancellation**\n\nRecords the order as cancelled in Supabase and notifies the customer.",
+        "height": 480,
+        "width": 688,
+        "color": "#D115AE"
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        3456,
+        432
+      ],
+      "id": "133cc696-e3ac-42d4-b188-58b7adbe3c11",
+      "name": "Sticky Note7"
     }
   ],
-  "pinData": {},
   "connections": {
     "Ask For Confirmation": {
       "main": [
@@ -994,6 +1024,39 @@
         [
           {
             "node": "Insert Cancelled Order",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send Order Confirmation&Receipt": {
+      "main": [
+        [
+          {
+            "node": "Result - Saved",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Insert into orders": {
+      "main": [
+        [
+          {
+            "node": "Build Order Items",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send Order Cancellation Reply": {
+      "main": [
+        [
+          {
+            "node": "Result - Cancelled",
             "type": "main",
             "index": 0
           }
@@ -1045,28 +1108,6 @@
         [
           {
             "node": "Normalize Input",
-            "type": "main",
-            "index": 0
-          }
-        ]
-      ]
-    },
-    "Send Order Confirmation&Receipt": {
-      "main": [
-        [
-          {
-            "node": "Result - Saved",
-            "type": "main",
-            "index": 0
-          }
-        ]
-      ]
-    },
-    "Send Order Cancellation Reply": {
-      "main": [
-        [
-          {
-            "node": "Result - Cancelled",
             "type": "main",
             "index": 0
           }
@@ -1175,17 +1216,6 @@
         ]
       ]
     },
-    "Insert into orders": {
-      "main": [
-        [
-          {
-            "node": "Build Order Items",
-            "type": "main",
-            "index": 0
-          }
-        ]
-      ]
-    },
     "Build Order Items": {
       "main": [
         [
@@ -1271,19 +1301,9 @@
       ]
     }
   },
-  "active": true,
-  "settings": {
-    "executionOrder": "v1",
-    "binaryMode": "separate",
-    "availableInMCP": true
-  },
-  "versionId": "cfc1ecbf-18b6-48be-ae51-91038abdc3d4",
+  "pinData": {},
   "meta": {
-    "aiBuilderAssisted": true,
-    "builderVariant": "mcp",
-    "instanceId": "55dc97c5d36875e47bfba83a744e67beaaa606fd1471950e8ed65ed158f2f715"
-  },
-  "nodeGroups": [],
-  "id": "bnDsdFH3faVNZDRY",
-  "tags": []
+    "templateCredsSetupCompleted": true,
+    "instanceId": "0ea98971b00b76a2cf587b00ffd15cda8d1590b66865896dc9928f0a4e403fef"
+  }
 }
