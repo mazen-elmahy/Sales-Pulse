@@ -5,11 +5,6 @@
 A Telegram bot that lets customers browse products and place orders through a guided chat, with n8n handling the automation, Supabase storing the data, and an admin dashboard showing sales metrics. A weekly sales report is also emailed automatically.
  
 Built by a 5-person team for the **DEPI AI Automation with n8n** track.
- 
-## Infographic
-
-![SalesPulse Infographic](Infographic/SalesPulse_Infographic.png)
-
 
 ---
  
