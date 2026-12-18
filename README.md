@@ -6,9 +6,10 @@ A Telegram bot that lets customers browse products and place orders through a gu
  
 Built by a 5-person team for the **DEPI AI Automation with n8n** track.
  
-##Infographic
+## Infographic
 
-![SalesPulse Infographic](Sales-Pulse/SalesPulse_Infographic.png)
+![SalesPulse Infographic](Infographic/SalesPulse_Infographic.png)
+
 
 ---
  
